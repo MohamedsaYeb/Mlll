@@ -1,0 +1,10 @@
+{
+  "name": "sakina",
+  "description": "تطبيق سكينة الإسلامي: مواقيت الصلاة الدقيقة، مكتبة كتب الحديث الشريف التسعة، الأذكار وحصن المسلم، أسماء الله الحسنى، ومساعد سكينة الذكي",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

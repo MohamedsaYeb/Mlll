@@ -1,0 +1,323 @@
+@font-face {
+  font-family: 'KFGQPC Uthman Taha Naskh';
+  src: url('/fonts/KFGQPC_Uthmanic_Script_HAFS_Regular.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: 'Thmanyah Sans';
+  src: url('/fonts/thmanyahsans-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Thmanyah Sans';
+  src: url('/fonts/thmanyahsans-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Thmanyah Serif Text';
+  src: url('/fonts/thmanyahseriftext-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Thmanyah Serif Text';
+  src: url('/fonts/thmanyahseriftext-Medium.woff2') format('woff2');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Thmanyah Serif Display';
+  src: url('/fonts/thmanyahserifdisplay-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Thmanyah Serif Display';
+  src: url('/fonts/thmanyahserifdisplay-Black.woff2') format('woff2');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Thmanyah Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Thmanyah Serif Text", ui-serif, Georgia, serif;
+  --font-display: "Thmanyah Serif Display", ui-serif, Georgia, serif;
+}
+
+:root {
+  font-family: var(--font-sans);
+  --top-space: 72px;
+  --side-space: 48px;
+  --bottom-space: 90px;
+
+  /* Sakeenah Authentic Apple iOS 27 Cut-Crystal Optics */
+  --glass-blur: 26px;
+  --glass-saturate: 210%;
+  --glass-border: rgba(43, 26, 16, 0.09);
+  
+  /* Pure Ambient Z-Axis Elevation Shadow */
+  --glass-ambient: 0 16px 36px -12px rgba(43, 26, 16, 0.14), 0 4px 10px -2px rgba(43, 26, 16, 0.06);
+  
+  /* TRUE APPLE SPECULAR HIGHLIGHT: Exactly 1px on TOP EDGE ONLY */
+  --glass-lensing: inset 0 1px 0 0 rgba(255, 255, 255, 0.90), 
+                   inset 0 -1px 0 0 rgba(43, 26, 16, 0.05);
+}
+
+/* 1. UNIVERSAL CUT-CRYSTAL PANEL */
+.cut-crystal-panel {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    rgba(253, 252, 251, 0.75) 0%,
+    rgba(244, 240, 234, 0.60) 100%
+  );
+  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) contrast(99%) brightness(102%);
+  backdrop-filter: blur(var(--glass-blur)) saturate(var(--glass-saturate)) contrast(99%) brightness(102%);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--glass-ambient), var(--glass-lensing);
+  transition: all 0.35s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.cut-crystal-panel:hover {
+  border-color: rgba(43, 26, 16, 0.14);
+  box-shadow: 0 20px 42px -10px rgba(43, 26, 16, 0.18), 
+              0 6px 14px -2px rgba(43, 26, 16, 0.08),
+              inset 0 1px 0 0 rgba(255, 255, 255, 1.0), 
+              inset 0 -1px 0 0 rgba(43, 26, 16, 0.08);
+}
+.cut-crystal-panel:active {
+  box-shadow: 0 10px 24px -12px rgba(43, 26, 16, 0.12),
+              0 2px 6px -2px rgba(43, 26, 16, 0.04),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+              inset 0 -1px 0 0 rgba(43, 26, 16, 0.06);
+}
+
+/* 2. UNIVERSAL CUT-CRYSTAL CAPSULE / PILL */
+.cut-crystal-capsule {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    rgba(253, 252, 251, 0.82) 0%,
+    rgba(244, 240, 234, 0.68) 100%
+  );
+  -webkit-backdrop-filter: blur(30px) saturate(220%) contrast(99%) brightness(103%);
+  backdrop-filter: blur(30px) saturate(220%) contrast(99%) brightness(103%);
+  border: 1px solid rgba(43, 26, 16, 0.10);
+  box-shadow: 0 16px 36px -10px rgba(43, 26, 16, 0.18),
+              0 4px 10px -2px rgba(43, 26, 16, 0.06),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.95),
+              inset 0 -1px 0 0 rgba(43, 26, 16, 0.05);
+  border-radius: 9999px;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.cut-crystal-capsule:hover {
+  border-color: rgba(43, 26, 16, 0.15);
+  box-shadow: 0 20px 42px -8px rgba(43, 26, 16, 0.22),
+              0 6px 14px -1px rgba(43, 26, 16, 0.08),
+              inset 0 1px 0 0 rgba(255, 255, 255, 1.0),
+              inset 0 -1px 0 0 rgba(43, 26, 16, 0.08);
+}
+.cut-crystal-capsule:active {
+  box-shadow: 0 8px 24px -12px rgba(43, 26, 16, 0.14),
+              0 2px 6px -2px rgba(43, 26, 16, 0.04),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.90),
+              inset 0 -1px 0 0 rgba(43, 26, 16, 0.05);
+}
+
+.cut-crystal-capsule-dark {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    rgba(43, 26, 16, 0.95) 0%,
+    rgba(27, 16, 10, 0.98) 100%
+  );
+  -webkit-backdrop-filter: blur(30px) saturate(220%);
+  backdrop-filter: blur(30px) saturate(220%);
+  border: 1px solid rgba(222, 171, 101, 0.35);
+  box-shadow: 0 12px 28px -8px rgba(43, 26, 16, 0.35),
+              inset 0 1px 0 0 rgba(222, 171, 101, 0.40);
+  border-radius: 9999px;
+  color: #fdfcfb;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.cut-crystal-capsule-dark:hover {
+  border-color: rgba(222, 171, 101, 0.55);
+  box-shadow: 0 16px 32px -6px rgba(43, 26, 16, 0.45),
+              inset 0 1px 0 0 rgba(222, 171, 101, 0.60);
+}
+
+.cut-crystal-capsule-gold {
+  position: relative;
+  background: #deab65;
+  border: 1px solid rgba(43, 26, 16, 0.15);
+  box-shadow: 0 4px 12px rgba(222, 171, 101, 0.25),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.3);
+  border-radius: 9999px;
+  color: #2b1a10;
+  transition: all 0.25s ease;
+}
+.cut-crystal-capsule-gold:hover {
+  background: #e4b775;
+  box-shadow: 0 6px 16px rgba(222, 171, 101, 0.35),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.4);
+  transform: translateY(-0.5px);
+}
+.cut-crystal-capsule-gold:active {
+  background: #d39f57;
+  transform: scale(0.97);
+}
+
+/* 3. UNIVERSAL CUT-CRYSTAL INPUT & SEARCH BAR */
+.cut-crystal-input {
+  position: relative;
+  background: rgba(253, 252, 251, 0.85);
+  -webkit-backdrop-filter: blur(20px) saturate(180%);
+  backdrop-filter: blur(20px) saturate(180%);
+  border: 1px solid rgba(43, 26, 16, 0.12);
+  box-shadow: inset 0 2px 4px rgba(43, 26, 16, 0.05),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.90);
+  border-radius: 9999px;
+  transition: all 0.25s ease;
+}
+.cut-crystal-input:focus-within {
+  border-color: #deab65;
+  box-shadow: 0 0 0 3px rgba(222, 171, 101, 0.22), inset 0 1px 0 0 rgba(255, 255, 255, 1);
+}
+
+/* 4. HIGH-LEGIBILITY SATIN CRYSTAL CARD */
+.cut-crystal-satin {
+  position: relative;
+  background: linear-gradient(
+    180deg,
+    rgba(253, 252, 251, 0.93) 0%,
+    rgba(248, 245, 240, 0.86) 100%
+  );
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(20px) saturate(160%);
+  border: 1px solid rgba(43, 26, 16, 0.08);
+  box-shadow: 0 10px 28px -10px rgba(43, 26, 16, 0.10),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.95);
+  border-radius: 28px;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.cut-crystal-satin:hover {
+  border-color: rgba(43, 26, 16, 0.12);
+  box-shadow: 0 14px 36px -8px rgba(43, 26, 16, 0.14),
+              inset 0 1px 0 0 rgba(255, 255, 255, 1.0);
+}
+.cut-crystal-satin:active {
+  box-shadow: 0 6px 18px -10px rgba(43, 26, 16, 0.08),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.92);
+}
+
+/* 5. CLEAN GEMSTONE HIGHLIGHT */
+.gem-rim-glow {
+  position: relative;
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.35) !important;
+  box-shadow: 0 8px 24px -6px rgba(43, 26, 16, 0.18),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.90),
+              inset 0 -1px 0 0 rgba(0, 0, 0, 0.08) !important;
+  transition: all 0.3s cubic-bezier(0.25, 1, 0.5, 1);
+}
+.gem-rim-glow:hover {
+  border-color: rgba(255, 255, 255, 0.50) !important;
+  box-shadow: 0 12px 32px -4px rgba(43, 26, 16, 0.22),
+              inset 0 1px 0 0 rgba(255, 255, 255, 1.0),
+              inset 0 -1px 0 0 rgba(0, 0, 0, 0.12) !important;
+}
+.gem-rim-glow:active {
+  box-shadow: 0 4px 16px -8px rgba(43, 26, 16, 0.14),
+              inset 0 1px 0 0 rgba(255, 255, 255, 0.85),
+              inset 0 -1px 0 0 rgba(0, 0, 0, 0.06) !important;
+}
+
+.font-quran {
+  font-family: 'KFGQPC Uthman Taha Naskh', 'Amiri', 'Traditional Arabic', serif !important;
+}
+
+/* Hide all scrollbars globally across the entire app */
+* {
+  -ms-overflow-style: none !important;
+  scrollbar-width: none !important;
+}
+*::-webkit-scrollbar {
+  display: none !important;
+  width: 0 !important;
+  height: 0 !important;
+}
+
+.hero-image {
+  animation: heroZoom 24s ease-in-out infinite alternate;
+  transform-origin: center center;
+}
+
+.ring-motion {
+  animation: ringPulse 3.8s ease-in-out infinite;
+}
+
+.progress-motion {
+  animation: progressGlow 2.8s ease-in-out infinite;
+}
+
+@keyframes heroZoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.08);
+  }
+}
+
+@keyframes ringPulse {
+  0%,
+  100% {
+    filter: drop-shadow(0 0 0 rgba(43, 26, 15, 0));
+  }
+  50% {
+    filter: drop-shadow(0 0 8px rgba(43, 26, 15, 0.25));
+  }
+}
+
+@keyframes progressGlow {
+  0%,
+  100% {
+    opacity: 0.88;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+/* Tab transition */
+.tab-content-enter {
+  animation: tabFadeIn 250ms ease-out;
+}
+
+@keyframes tabFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
